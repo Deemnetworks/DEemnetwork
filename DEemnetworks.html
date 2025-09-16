@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Deemah Alharthi</title>
+  <style>
+    :root{
+      --card:#0b1220; --muted:#94a3b8; --accent:#06b6d4;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui,Segoe UI,Roboto,"Noto Sans",sans-serif;
+      background:#000;
+      color:#e6eef6;
+      direction:ltr;
+      overflow-x:hidden;
+    }
+    canvas#stars {
+      position: fixed;
+      top:0; left:0;
+      width:100%; height:100%;
+      z-index:-1;
+    }
+    .container{max-width:1000px;margin:28px auto;padding:20px;}
+    header{display:flex;gap:16px;align-items:center; flex-direction:row;}
+    .avatar{
+      width:96px;height:96px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#7c3aed);
+      display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px;color:#021223;
+      box-shadow:0 6px 20px rgba(2,18,35,0.6);
+    }
+    h1{margin:0;font-size:22px}
+    p.lead{color:var(--muted);margin:6px 0 0}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:22px}
+    .card{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(2,8,23,0.6)}
+    .socials{display:flex;gap:10px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:10px;text-decoration:none;color:inherit;border:1px solid rgba(255,255,255,0.04)}
+    .btn:hover{transform:translateY(-3px)}
+    .projects li{margin-bottom:10px}
+    footer{margin-top:20px;color:var(--muted);font-size:13px;text-align:left}
+    @media (max-width:520px){header{gap:12px}.avatar{width:72px;height:72px;font-size:22px}}
+    .club-logo {
+  width:64px;
+  height:64px;
+  object-fit:cover;
+  border-radius:50%;
+  box-shadow:0 2px 6px rgba(0,0,0,0.5);
+  transition:transform .2s ease;
+}
+club logo:hover {
+  transform:scale(1.08);
+}
+.club {
+  text-align:center;
+}
+
+.email {
+  color: var(--muted);
+  margin: 6px 0;
+  font-size: 20px;   /* حجم النص الأساسي */
+}
+
+.email-link {
+  color: #7b3ff3ff;
+  text-decoration: none;
+  font-size: 15px;   /* حجم الإيميل */
+  font-weight: 200;
+}
+
+.email-link:hover {
+  text-decoration: underline;
+}
+
+footer {
+  position: fixed;   
+  bottom: 20px;      /* المسافة عن أسفل الشاشة */
+  left: 50%;         
+  transform: translateX(-50%); 
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+  padding: 8px 0;
+  background: transparent; 
+  width: auto;      
+}
+
+  </style>
+</head>
+<body>
+  <canvas id="stars"></canvas>
+
+  <div class="container">
+    <header>
+      <div class="avatar">DA</div>
+      <div>
+        <h1>Deemah Alharthi</h1>
+        <p class="lead">IT Student • Front-End Developer Cybersecurity • Information Security • Network Security • UX/UI Design (Figma) • Web Development • Coding • Systems</p>
+     
+ 
+    </header>
+
+    <div class="cards">
+      <!-- Accounts Card -->
+      <div class="card">
+        <h3>My Accounts</h3>
+        <div class="socials" style="margin-top:10px">
+          <a class="btn" href="http://linkedin.com/in/deemah-alharthi-43911930a" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://x.com/deemnetworks?s=21" target="_blank" rel="noopener">X</a>
+          <a class="btn" href="https://cyberhub.sa/profile/Deemah_musleh" target="_blank" rel="noopener">CyberHub</a>
+          <a class="btn" href="https://github.com/Deemnetworks" target="_blank" rel="noopener">GitHub</a>
+
+
+        </div>
+      </div>
+
+  <!-- Member of Card -->
+<div class="card">
+  <h3>Member of</h3>
+  <div class="clubs" style="display:flex;flex-wrap:wrap;gap:14px;margin-top:10px">
+    <div class="club">
+      <img src="Cybersecurity.jpg" alt="Cybersecurity" class="club-logo">
+      <p style="margin:6px 0 0;font-size:13px;color:var(--muted)">Cybersecurity</p>
+    </div>
+    <div class="club">
+      <img src="cyberhub.jpg" alt="cyberhub" class="club-logo">
+      <p style="margin:6px 0 0;font-size:13px;color:var(--muted)">cyberhub</p>
+    </div>
+
+    <!-- زودي عدد الأندية حسب حاجتك -->
+  </div>
+</div>
+
+
+      <!-- Quick Info Card -->
+      <div class="card">
+        <h3>Academic Major</h3>
+        <p style="color:var(--muted);margin:6px 0">Network Security Diploma — University: TU —2020 To 2022</p>
+        <p style="color:var(--muted);margin:6px 0">Bachelor's in Information Technology and Security— University: TU —2022 To 2026</p>
+      </div>
+
+  <!-- Contact Card -->
+<!-- Contact Card -->
+<div class="card">
+  <h3>Get in Touch</h3>
+  <p class="email">
+    Email: 
+    <a href="mailto:deemah2002alharthi@gmail.com" class="email-link">
+       deemah2002alharthi@gmail.com
+    </a>
+  </p>
+</div>
+
+
+<footer>© <span id="year"></span>  All rights reserved</footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const canvas = document.getElementById('stars');
+    const ctx = canvas.getContext('2d');
+    let w = canvas.width = window.innerWidth;
+    let h = canvas.height = window.innerHeight;
+
+    const stars = [];
+    const numStars = 200;
+    for(let i=0;i<numStars;i++){
+      stars.push({
+        x: Math.random()*w,
+        y: Math.random()*h,
+        radius: Math.random()*1.2,
+        speed: Math.random()*0.5+0.2
+      });
+    }
+
+    function animate(){
+      ctx.fillStyle = 'rgba(0,0,0,0.2)';
+      ctx.fillRect(0,0,w,h);
+      ctx.fillStyle = '#fff';
+      for(let star of stars){
+        star.y -= star.speed;
+        if(star.y < 0) star.y = h;
+        ctx.beginPath();
+        ctx.arc(star.x, star.y, star.radius, 0, Math.PI*2);
+        ctx.fill();
+      }
+      requestAnimationFrame(animate);
+    }
+    animate();
+
+    window.addEventListener('resize', ()=>{
+      w = canvas.width = window.innerWidth;
+      h = canvas.height = window.innerHeight;
+    });
+  </script>
+</body>
+</html>
